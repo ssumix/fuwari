@@ -60,7 +60,7 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "Linkedin",
 			icon: "fa6-brands:linkedin",
-			url: "https://www.linkedin.com/in/samawalidmekky/",
+			url: "https://www.linkedin.com/in/sama-alwalid/",
 		},
 		{
 			name: "Github",
